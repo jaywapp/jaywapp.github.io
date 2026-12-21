@@ -66,6 +66,7 @@ export default async function HomePage({ params }: { params: { locale: string } 
         <nav className="nav" aria-label={c('mainMenu')}>
           <a href="#work">{t('work')}</a>
           <a href="#made">{t('made')}</a>
+          <a href="#writing">{t('writing')}</a>
           <a href={resume}>{c('resume')}</a>
           <ExtLink href="https://github.com/jaywapp">{t('github')}</ExtLink>
           <a href="mailto:jaywapp16@gmail.com">{t('email')}</a>
@@ -104,6 +105,18 @@ export default async function HomePage({ params }: { params: { locale: string } 
             </a>
           </div>
         </section>
+        <section aria-labelledby="approach">
+          <h2 id="approach">{t('approach')}</h2>
+          <p className="lead">{home.approachLead}</p>
+          <ul className="made">
+            {home.approach.map((step) => (
+              <li key={step.name}>
+                <h3 className="made-name">{step.name}</h3>
+                <p>{step.line}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
         <section aria-labelledby="made">
           <h2 id="made">{t('made')}</h2>
           <p className="lead">{home.madeLead}</p>
@@ -117,6 +130,14 @@ export default async function HomePage({ params }: { params: { locale: string } 
               </ul>
             </div>
           ))}
+        </section>
+        <section aria-labelledby="writing">
+          <h2 id="writing">{t('writing')}</h2>
+          <ul className="made">
+            {home.writing.map((m) => (
+              <Made key={m.name} item={m} />
+            ))}
+          </ul>
         </section>
         <section aria-labelledby="career">
           <h2 id="career">{t('career')}</h2>

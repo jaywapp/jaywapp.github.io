@@ -132,6 +132,7 @@ export default async function ResumePage({ params }: { params: { locale: string 
               {/* Same projects as the home page, so the two lists cannot drift apart. */}
               {homeContent[locale].madeGroups
                 .flatMap((g) => g.items)
+                .concat(homeContent[locale].writing.slice(0, 1))
                 .map((m) => {
                   const href = m.live?.href ?? m.repo;
                   return (

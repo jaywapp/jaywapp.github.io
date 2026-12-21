@@ -22,3 +22,7 @@
 - 커리어 사이트 개편 시안(홈 M, 이력서 I로 구현): [1라운드 시안 3종](ux-concepts/career-site/README.md), [2라운드 문서형 5종](ux-concepts/career-site-document/README.md), [3라운드 심플 5종](ux-concepts/career-site-simple/README.md), [4라운드 홈 3종](ux-concepts/career-site-home/README.md), [제품 정의](../PRODUCT.md)
 - K리그 이적현황과 축의함 추가 · [분석](portfolio-services-analysis.md), [설계](portfolio-services-design.md), [작업](portfolio-services-tasks.md)
 - 공개 항목과 기술 위키 · [분석](portfolio-catalog-analysis.md), [설계](portfolio-catalog-design.md), [작업](portfolio-catalog-tasks.md)
+
+## AI·AX 중심의 홈 콘텐츠 (2026-12-22)
+
+- [분석](ai-workflows-analysis.md) · [설계](ai-workflows-design.md) · [작업](ai-workflows-tasks.md)

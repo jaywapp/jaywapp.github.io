@@ -1,7 +1,7 @@
 {
   "meta": {
-    "homeTitle": "Junyoung Park | Developer Productivity & Tooling Engineer",
-    "homeDescription": "Developer Productivity and Tooling Engineer building internal tools, automation, AI workflows, and developer platforms.",
+    "homeTitle": "Junyoung Park | AI & Developer Productivity Engineer",
+    "homeDescription": "Junyoung Park builds AI agents and developer tools for crash analysis, code review, MCP integrations, and workflow automation.",
     "resumeTitle": "Junyoung Park Résumé | Developer Productivity & Tooling Engineer",
     "resumeDescription": "The résumé of Junyoung Park: experience, work, skills, education, and certification on one page."
   },
@@ -19,7 +19,9 @@
     "github": "GitHub",
     "email": "Email",
     "workMore": "See the detail on the résumé",
-    "careerMore": "Full résumé"
+    "careerMore": "Full résumé",
+    "approach": "How I work",
+    "writing": "Writing and knowledge"
   },
   "resume": {
     "savePdf": "Save as PDF",
