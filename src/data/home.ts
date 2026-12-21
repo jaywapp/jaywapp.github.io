@@ -87,11 +87,26 @@ function madeGroups(locale: Locale): MadeGroup[] {
             : 'A web app showing V-League and K League schedules, pre-match predictions, results, and prediction records',
         },
         {
+          name: ko ? 'K리그 이적현황 데이터 보드' : 'K League Transfer Tracker',
+          live: { label: site(ko), href: 'https://k-league-transfers.kr/' },
+          repo: 'https://github.com/jaywapp/kleague-transfers',
+          line: ko
+            ? 'K리그1·2 구단별 선수 이적과 코칭스태프 변동을 공식 발표, 언론 보도, 미확인 소문으로 구분해 보여 주는 웹앱'
+            : 'Track K League 1 and 2 transfers and coaching changes by club, with filters for official announcements, press reports, and rumors',
+        },
+        {
           name: 'Marvelog',
           live: { label: site(ko), href: 'https://marvelog.kr/' },
           line: ko
             ? '마블 영상물의 감상 상태를 가입 없이 기록하고 정주행 진행률을 확인하는 웹 앱'
             : 'A web app for tracking which Marvel titles you have watched, with no sign-up',
+        },
+        {
+          name: ko ? '축의함' : 'Blessbox',
+          live: { label: site(ko), href: 'https://blessbox.vercel.app/' },
+          line: ko
+            ? '관계와 식대, 참석 인원에 따라 축의금을 추천하고 예비부부의 예식 비용을 계산하는 웹앱'
+            : 'A calculator that suggests a wedding gift based on your relationship, meal cost, and party size, and helps couples estimate wedding expenses',
         },
         {
           name: ko ? '내새끼달력' : 'Baby Calendar',
