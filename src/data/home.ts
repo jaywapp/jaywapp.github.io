@@ -58,19 +58,41 @@ function madeGroups(locale: Locale): MadeGroup[] {
       title: ko ? '서비스와 앱' : 'Services and apps',
       items: [
         {
+          name: ko ? '팀프레드' : 'Teampread',
+          live: { label: site(ko), href: 'https://teampread.com/' },
+          line: ko
+            ? '모임 회비, 장부, 출석을 Google 스프레드시트 위에서 관리하는 웹 앱'
+            : 'A web app that manages club dues, ledgers, and attendance on top of Google Sheets',
+        },
+        {
+          name: ko ? '경충FC' : 'Gyungchung FC',
+          live: { label: site(ko), href: 'https://gyungchung.vercel.app/' },
+          line: ko
+            ? '축구 클럽 경충FC의 운영을 위한 웹과 모바일 앱'
+            : 'Web and mobile apps for running the football club Gyungchung FC',
+        },
+        {
+          name: ko ? 'K리그 이적현황 데이터 보드' : 'K League Transfer Tracker',
+          live: { label: site(ko), href: 'https://k-league-transfers.kr/' },
+          repo: 'https://github.com/jaywapp/kleague-transfers',
+          line: ko
+            ? 'K리그1·2 구단별 선수 이적과 코칭스태프 변동을 공식 발표, 언론 보도, 미확인 소문으로 구분해 보여 주는 웹앱'
+            : 'Track K League 1 and 2 transfers and coaching changes by club, with filters for official announcements, press reports, and rumors',
+        },
+        {
+          name: ko ? '동네화폐 지도' : 'Local Currency Map',
+          live: { label: site(ko), href: 'https://gift-certificate-map.vercel.app/' },
+          line: ko
+            ? '성남사랑상품권을 쓸 수 있는 가게를 지역과 업종별로 찾아보는 지도'
+            : 'A map of shops that accept Seongnam local currency, with filters for district and business type',
+        },
+        {
           name: ko ? '아이엠 헤드코치' : 'I am Headcoach',
           live: { label: ko ? '소개 페이지' : 'About page', href: 'https://jaywapp.com/iam-headcoach/' },
           repo: 'https://github.com/jaywapp/squad-maker',
           line: ko
             ? '축구와 풋살의 선수 배치, 움직임 패턴, 전술 저장과 공유를 돕는 전술 도구'
             : 'A tactics tool for football and futsal: player placement, movement patterns, saving and sharing tactics',
-        },
-        {
-          name: ko ? '팀프레드' : 'Teampread',
-          live: { label: site(ko), href: 'https://teampread.com/' },
-          line: ko
-            ? '모임 회비, 장부, 출석을 Google 스프레드시트 위에서 관리하는 웹 앱'
-            : 'A web app that manages club dues, ledgers, and attendance on top of Google Sheets',
         },
         {
           name: ko ? '이지스쿼드' : 'Easy Squad',
@@ -85,14 +107,6 @@ function madeGroups(locale: Locale): MadeGroup[] {
           line: ko
             ? 'V리그와 K리그의 경기 일정, 사전 예측, 결과와 예측 성적을 보여 주는 웹앱'
             : 'A web app showing V-League and K League schedules, pre-match predictions, results, and prediction records',
-        },
-        {
-          name: ko ? 'K리그 이적현황 데이터 보드' : 'K League Transfer Tracker',
-          live: { label: site(ko), href: 'https://k-league-transfers.kr/' },
-          repo: 'https://github.com/jaywapp/kleague-transfers',
-          line: ko
-            ? 'K리그1·2 구단별 선수 이적과 코칭스태프 변동을 공식 발표, 언론 보도, 미확인 소문으로 구분해 보여 주는 웹앱'
-            : 'Track K League 1 and 2 transfers and coaching changes by club, with filters for official announcements, press reports, and rumors',
         },
         {
           name: 'Marvelog',
@@ -114,13 +128,6 @@ function madeGroups(locale: Locale): MadeGroup[] {
           line: ko
             ? '임신 준비부터 육아까지 아기의 일정을 한눈에 관리하는 웹 서비스'
             : 'A web service for keeping a baby’s schedule in one place, from planning a pregnancy through parenting',
-        },
-        {
-          name: ko ? '경충FC' : 'Gyungchung FC',
-          live: { label: site(ko), href: 'https://gyungchung.vercel.app/' },
-          line: ko
-            ? '축구 클럽 경충FC의 운영을 위한 웹과 모바일 앱'
-            : 'Web and mobile apps for running the football club Gyungchung FC',
         },
         {
           name: 'CardRadar',
@@ -168,11 +175,46 @@ function madeGroups(locale: Locale): MadeGroup[] {
             : 'A Windows CLI that reports the tokens a single task used in Claude Code and Codex CLI',
         },
         {
+          name: 'AI Usage Dashboard',
+          live: { label: ko ? '다운로드' : 'Download', href: 'https://github.com/jaywapp/AiUsageWidget/releases' },
+          repo: 'https://github.com/jaywapp/AiUsageWidget',
+          line: ko
+            ? 'Claude Code와 Codex CLI의 로컬 기록을 읽어 기간별, 모델별 토큰 사용량을 비교하는 대시보드'
+            : 'A local dashboard for comparing Claude Code and Codex CLI token usage by date and model',
+        },
+        {
+          name: 'UnrealEditorBridge',
+          repo: 'https://github.com/jaywapp/UnrealEditorBridge',
+          line: ko
+            ? 'UE5 에디터의 에셋 정보와 변경 이벤트를 공유 메모리로 외부 .NET·WPF 도구에 전달하는 IPC 브리지'
+            : 'An IPC bridge that streams asset data and change events from Unreal Editor 5 to .NET and WPF tools through shared memory',
+        },
+        {
+          name: 'TimeTree MCP',
+          repo: 'https://github.com/jaywapp/TimeTree-MCP',
+          line: ko
+            ? '비공식 개인용 TimeTree MCP 서버를 포크해 읽기 전용 모드를 추가하고 동시 요청 시 중복 로그인을 줄였습니다.'
+            : 'A personal fork of an unofficial TimeTree MCP server. I added a read-only mode and shared sign-in across concurrent requests.',
+        },
+        {
           name: 'AI Debate',
           repo: 'https://github.com/jaywapp/ai-debate',
           line: ko
             ? 'Claude와 Codex가 여러 라운드로 논쟁하고 독립된 판정자가 결론을 내리는 워크플로우'
             : 'A workflow where Claude and Codex debate over several rounds and an independent judge decides',
+        },
+      ],
+    },
+    {
+      title: ko ? '글과 지식' : 'Writing and knowledge',
+      items: [
+        {
+          name: ko ? '기술 위키' : 'Engineering Wiki',
+          live: { label: ko ? '위키 읽기' : 'Read wiki', href: 'https://jaywapp-wiki.vercel.app/' },
+          repo: 'https://github.com/jaywapp/wiki',
+          line: ko
+            ? '개발 도구를 만들며 해결한 문제와 AI 활용법, 프로젝트 설계 결정을 기록한 개인 위키'
+            : 'Notes in Korean on developer tools, troubleshooting, AI workflows, and project design decisions',
         },
       ],
     },
